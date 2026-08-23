@@ -1,8 +1,8 @@
 class Mnemo < Formula
   desc "Record voice notes, transcribe them with ElevenLabs, and store them in Hindsight"
   homepage "https://github.com/Toady00/mnemo"
-  url "https://github.com/Toady00/mnemo/releases/download/v0.3.0/mnemo-aarch64-apple-darwin.tar.gz"
-  sha256 "2db150c0e939e8e4c4fc4804379d8c17cb0cf15789c7dddccac7868fcc45f45c"
+  url "https://github.com/Toady00/mnemo/releases/download/v0.4.0/mnemo-aarch64-apple-darwin.tar.gz"
+  sha256 "441d71fec0d9a74e3388106d35f57e516cfd376639e0ef7cc7549186d1614682"
   license "MIT"
 
   head "https://github.com/Toady00/mnemo.git", branch: "master"
